@@ -1,6 +1,7 @@
 # Lezioni-Cybersecurity-Tor-Vergata
 
-I materiali didattici per la parte relativa ai Firewall Applicativi e alle Blockchain, fare riferimento a
+Qui trovate tutti i materiali didattici prodotti da Maurizio Talamo e Franco Arcieri.
+Per le dispense, manuali e esercitazioni sui Firewall Applicativi e sulle Blockchain, fare riferimento a
 - [Blockchain](https://github.com/afrrcainecroi/BChainGenerator-fabric-2.5.15-bridge),
 - [Architettura, modelli e esempi](https://github.com/afrrcainecroi/dcssf-student),
 - [Codici open source](https://github.com/afrrcainecroi/dcssf).
